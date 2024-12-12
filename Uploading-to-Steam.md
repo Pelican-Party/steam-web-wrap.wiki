@@ -25,6 +25,24 @@ Finally, don't forget to click **Save** afterwards!
 
 <img width="547" alt="image" src="https://github.com/user-attachments/assets/c5d9fc8a-7906-48d8-898e-51739ecc06d9" />
 
+# Granting
+
+Head over to your **App Admin page** -> **View Associated Items** and click **All Associated Packages, DLC, Demos And Tools**
+
+<img width="861" alt="image" src="https://github.com/user-attachments/assets/26d20086-b544-44f0-8f4c-8b9e53b4c250" />
+
+Click on the title of your package:
+
+<img width="541" alt="image" src="https://github.com/user-attachments/assets/acfed819-f061-4ad8-b4c6-71622e188a2c" />
+
+Then click the **Add/Remove Depots** button and make sure the two depots you just created are checked:
+
+<img width="454" alt="image" src="https://github.com/user-attachments/assets/e0c9d5c3-ce21-4260-9155-ddfdcc0c53e4" />
+
+And finally do the same for your development and beta packages:
+
+<img width="485" alt="image" src="https://github.com/user-attachments/assets/cce9f957-ab43-4bc6-949a-65824941aac6" />
+
 # Using Shared Depots
 
 If you plan on releasing multiple games using Steam Web Wrap, you might want to reuse these depots as a 'shared depot'. 
