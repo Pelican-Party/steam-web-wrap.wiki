@@ -25,7 +25,7 @@ Finally, don't forget to click **Save** afterwards!
 
 <img width="547" alt="image" src="https://github.com/user-attachments/assets/c5d9fc8a-7906-48d8-898e-51739ecc06d9" />
 
-# Granting
+# Adding the Depots to Your Packages
 
 Head over to your **App Admin page** -> **View Associated Items** and click **All Associated Packages, DLC, Demos And Tools**
 
@@ -52,3 +52,28 @@ The [Steamworks documentation](https://partner.steamgames.com/doc/store/applicat
 <img width="603" alt="image" src="https://github.com/user-attachments/assets/546ba31a-bb48-4b61-b1af-553cceb95b17" />
 
 You might also be able to change the name of your install folder later, but we decided to group all our games under the 'Pelican Party Games' folder from the start.
+
+## Configuring Launch Options
+
+Finally, Steam has to know which executable to launch and its command line flags. On the same page (under **Installation** -> **General Installation**) you can add the following two launch options:
+
+<img width="995" alt="image" src="https://github.com/user-attachments/assets/716dc825-7bba-45ee-b322-81fc31cb1c38" />
+
+Make sure to point the `--url=` argument to your page.
+
+Once this is done, you can head over to the **Publish** tab and submit your changes. This will not release the game, only update your configuration, which is needed for the next step.
+
+## Uploading Steam Web Wrap
+
+Download the Linux and Windows build from the [releases page](https://github.com/Pelican-Party/steam-web-wrap/releases). And head over to **SteamPipe** -> **Builds** again.
+
+Since Steam Web Wrap is under the 2GB upload limit, you can upload it through the web interface. Click the 'here' link on the Builds page:
+
+<img width="553" alt="image" src="https://github.com/user-attachments/assets/be5cde8a-8f5e-47f9-8476-9f07806c6958" />
+
+Upload the two builds and optionally leave a note (such as the build version).
+Make sure to also set it live for the 'default' branch and then hit **Commit**.
+
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/569cd32a-a46d-4174-9d8d-ed45ff118ed6" />
+
+Once this is done you can try
