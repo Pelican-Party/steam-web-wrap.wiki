@@ -1,4 +1,4 @@
-# Launching the Steam Web Wrap
+## Launching the Steam Web Wrap
 
 At the moment, only online pages can be run using Steam Web Wrap, so the first step is to make sure your game is published online somewhere. If you haven't done this yet, you may also use https://steam-web-wrap-demo.deno.dev/ for experimentation.
 
@@ -21,7 +21,7 @@ Additional command line flags include:
 - `--no-fullscreen` to launch the application in windowed mode
 - `--show-debug-menu` to include a 'Debug' menu (next to File, Edit, Window) that allows you to reload the page and show DevTools
 
-# Toggling Fullscreen Programmatically
+## Toggling Fullscreen Programmatically
 
 You can use the [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API) like you normally would:
 
@@ -38,7 +38,7 @@ Pages running in a browser don't normally start in fullscreen. But pages launche
 > [!NOTE]
 > The fullscreen state is not maintained across sessions at the moment.
 
-# Giving Users a Way to Exit Your Game
+## Giving Users a Way to Exit Your Game
 
 In a browser, users can close your page at any time. But since Steam Web Wrap launches games in full screen by default, it might be difficult for users to find out how to close your game.
 
