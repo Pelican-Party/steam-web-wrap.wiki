@@ -76,4 +76,4 @@ Make sure to also set it live for the 'default' branch and then hit **Commit**.
 
 <img width="959" alt="image" src="https://github.com/user-attachments/assets/569cd32a-a46d-4174-9d8d-ed45ff118ed6" />
 
-Once this is done you can try
+Once this is done you should be able to download the game from the Steam client using an account which is in the "Everyone" group in your Steamworks partner accounts.
