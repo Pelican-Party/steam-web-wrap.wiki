@@ -1,4 +1,4 @@
-# Launching the Application
+# Launching the Steam Web Wrap
 
 At the moment, only online pages can be run using Steam Web Wrap, so the first step is to make sure your game is published online somewhere. If you haven't done this yet, you may also use https://steam-web-wrap-demo.deno.dev/ for experimentation.
 
