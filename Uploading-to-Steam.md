@@ -72,7 +72,7 @@ Since Steam Web Wrap is under the 2GB upload limit, you can upload it through th
 <img width="553" alt="image" src="https://github.com/user-attachments/assets/be5cde8a-8f5e-47f9-8476-9f07806c6958" />
 
 Upload the two builds and optionally leave a note (such as the build version).
-Make sure to also set it live for the 'default' branch and then hit **Commit**.
+Make sure to also set it live for the 'default' branch (if you want the changes to be available immediately) and then hit **Commit**.
 
 <img width="959" alt="image" src="https://github.com/user-attachments/assets/569cd32a-a46d-4174-9d8d-ed45ff118ed6" />
 
