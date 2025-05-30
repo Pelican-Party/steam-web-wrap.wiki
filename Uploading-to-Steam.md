@@ -63,7 +63,7 @@ For you first Game, you can just follow the above instructions. Then when the ti
 
 <img width="1396" alt="image" src="https://github.com/user-attachments/assets/d3016503-35ba-491f-b08c-e0e993fe9a26" />
 
-You can ignore the red warnings, we'll fix that in the steps below.
+If you see the same red warnings as in the above screenshot, make sure you completed the steps in the [Adding the Depots to Your Packages](#adding-the-depots-to-your-packages) section.
 
 ## Configuring Launch Options
 
