@@ -53,6 +53,18 @@ The [Steamworks documentation](https://partner.steamgames.com/doc/store/applicat
 
 You might also be able to change the name of your install folder later, but we decided to group all our games under the 'Pelican Party Games' folder from the start.
 
+For you first Game, you can just follow the above instructions. Then when the time comes to publish your second game:
+1. Head over to the **SteamPipe** -> **Depots** tab again
+2. Click the **Add Shared Depot** button
+3. Type the name of your first game
+4. Select one of the depots you created for your previous game.
+5. Repeat the process for all architectures
+6. Don't forget to click **Save**.
+
+<img width="1396" alt="image" src="https://github.com/user-attachments/assets/d3016503-35ba-491f-b08c-e0e993fe9a26" />
+
+You can ignore the red warnings, we'll fix that in the steps below.
+
 ## Configuring Launch Options
 
 Finally, Steam has to know which executable to launch and its command line flags. On the same page (under **Installation** -> **General Installation**) you can add the following two launch options:
