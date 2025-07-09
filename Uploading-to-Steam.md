@@ -65,13 +65,16 @@ For you first Game, you can just follow the above instructions. Then when the ti
 <img width="1313" alt="image" src="https://github.com/user-attachments/assets/e8650f63-cfca-42bf-b610-5b83db8d36a1" />
 
 > [!WARNING]
-> If you see the same red warnings as in the above screenshot, make sure you completed the steps in the [Adding the Depots to Your Packages](#adding-the-depots-to-your-packages) section.
+> The red warnings in the above screenshot are always visible, but they should disappear once you click Save. If they don't, make sure you completed the steps in the [Adding the Depots to Your Packages](#adding-the-depots-to-your-packages) section. Since shared depots can't be added to packages until you configure them on this screen, you likely haven't completed those steps yet.
 
 > [!NOTE]  
 > You need at least one (non-shared) depot which is unique for every game. Without this, you'll run into issues while trying to complete the 'Your Game Build' checklist. Specifically the 'At Least One Build Configured' item will contain a note saying 'You need to have a build set as the default public build in the builds tab of the Steamworks settings'. Unfortunately, this tab will be missing a lot of the UI required to configure the default public build.
 > <img width="325" alt="image" src="https://github.com/user-attachments/assets/decbaebe-4ec3-4707-aac5-e035a0772341" />
 >
-> To solve this, you can create a (non-shared) depot for your second game. Then in **SteamPipe** -> **Builds**, simply upload an empty zip for this depot. Instructions for this are similar to the [Uploading Steam Web Wrap](#uploading-steam-web-wrap) instructions. Once this is done
+> To solve this, you can create a (non-shared) depot for your second game. Then in **SteamPipe** -> **Builds**, simply upload an empty zip for this depot. Instructions for this are similar to the [Uploading Steam Web Wrap](#uploading-steam-web-wrap) instructions. Don't forget to set the 'Set build live for branch' dropdown to 'default', as this is what completes the checklist item.
+> 
+> If you forgot to do this, you can still do this under the **Builds** tab. Set the `-- Select an app branch --` dropdown to 'default', click **Preview Change** and click the **Set Build Live Now** button.
+> 
 > It seems like this step purely exists to satisfy this checklist, since the Steam client appears to launch games without non-shared depots just fine. Heck, it seems like you can even delete the depot you just created without getting the checklist item unchecked again.
 
 ## Configuring Launch Options
