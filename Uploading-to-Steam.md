@@ -25,7 +25,45 @@ Finally, don't forget to click **Save** afterwards!
 
 <img width="547" alt="image" src="https://github.com/user-attachments/assets/c5d9fc8a-7906-48d8-898e-51739ecc06d9" />
 
+## Using Shared Depots
+
+If you plan on releasing multiple games using Steam Web Wrap, you might want to reuse these depots as a 'shared depot'. 
+
+The [Steamworks documentation](https://partner.steamgames.com/doc/store/application/depots#shared_content_depots) mentions that if you want the Steam client to keep only one copy of the content on the user's disk, you should reuse the same 'Install Folder' for all your games using this depot. This setting can be found under **Installation** -> **General Installation**:
+
+<img width="603" alt="image" src="https://github.com/user-attachments/assets/546ba31a-bb48-4b61-b1af-553cceb95b17" />
+
+You might also be able to change the name of your install folder later, but we decided to group all our games under the 'Pelican Party Games' folder from the start.
+
+For you first Game, you can just follow the [Adding Depots in Steamworks instructions above](#adding-depots-in-steamworks). Then when the time comes to publish your second game:
+1. Head over to the **SteamPipe** -> **Depots** tab again
+1. Click the **Add Shared Depot** button
+1. Type the name of your first game
+1. Select one of the depots you created for your previous game.
+1. Repeat the process for all architectures
+1. Add at least one (non-shared) depot, you can use any name or settings, as it can be removed later.
+1. Don't forget to click **Save**.
+
+<img width="1313" alt="image" src="https://github.com/user-attachments/assets/e8650f63-cfca-42bf-b610-5b83db8d36a1" />
+
+> [!NOTE]
+> We'll fix the red warnings later in the [Adding the Depots to Your Packages section below](#adding-the-depots-to-your-packages).
+>
+> If you are making changes to this section, note that the red warning are always visible, but they should disappear once you click Save.
+
+> [!NOTE]  
+> You need at least one (non-shared) depot which is unique for every game. Without this, you'll run into issues while trying to complete the 'Your Game Build' checklist. Specifically the 'At Least One Build Configured' item will contain a note saying 'You need to have a build set as the default public build in the builds tab of the Steamworks settings'. Unfortunately, this tab will be missing a lot of the UI required to configure the default public build.
+> <img width="325" alt="image" src="https://github.com/user-attachments/assets/decbaebe-4ec3-4707-aac5-e035a0772341" />
+>
+> To solve this, you can create a (non-shared) depot for your second game. Then in **SteamPipe** -> **Builds**, simply upload an empty zip for this depot. Instructions for this are similar to the [Uploading Steam Web Wrap](#uploading-steam-web-wrap) instructions. Don't forget to set the 'Set build live for branch' dropdown to 'default', as this is what completes the checklist item.
+> 
+> If you forgot to do this, you can still do this under the **Builds** tab. Set the `-- Select an app branch --` dropdown to 'default', click **Preview Change** and click the **Set Build Live Now** button.
+> 
+> It seems like this step purely exists to satisfy this checklist, since the Steam client appears to launch games without non-shared depots just fine. Heck, it seems like you can even delete the depot you just created without getting the checklist item unchecked again.
+
 ## Adding the Depots to Your Packages
+
+The depots you just configured are just that, a configuration. But we still need to tell Steam who should have access to these depots.
 
 Head over to your **App Admin page** -> **View Associated Items** and click **All Associated Packages, DLC, Demos And Tools**
 
@@ -39,43 +77,12 @@ Then click the **Add/Remove Depots** button and make sure the two depots you jus
 
 <img width="454" alt="image" src="https://github.com/user-attachments/assets/e0c9d5c3-ce21-4260-9155-ddfdcc0c53e4" />
 
+> [!NOTE]
+> This screen only lists depots which have been configured for your app. If this is your second game and you are making use of shared depots, you'll have to complete the steps in [Using Shared Depots](#using-shared-depots) first.
+
 And finally do the same for your development and beta packages:
 
 <img width="485" alt="image" src="https://github.com/user-attachments/assets/cce9f957-ab43-4bc6-949a-65824941aac6" />
-
-## Using Shared Depots
-
-If you plan on releasing multiple games using Steam Web Wrap, you might want to reuse these depots as a 'shared depot'. 
-
-The [Steamworks documentation](https://partner.steamgames.com/doc/store/application/depots#shared_content_depots) mentions that if you want the Steam client to keep only one copy of the content on the user's disk, you should reuse the same 'Install Folder' for all your games using this depot. This setting can be found under **Installation** -> **General Installation**:
-
-<img width="603" alt="image" src="https://github.com/user-attachments/assets/546ba31a-bb48-4b61-b1af-553cceb95b17" />
-
-You might also be able to change the name of your install folder later, but we decided to group all our games under the 'Pelican Party Games' folder from the start.
-
-For you first Game, you can just follow the above instructions. Then when the time comes to publish your second game:
-1. Head over to the **SteamPipe** -> **Depots** tab again
-1. Click the **Add Shared Depot** button
-1. Type the name of your first game
-1. Select one of the depots you created for your previous game.
-1. Repeat the process for all architectures
-1. Add at least one (non-shared) depot, you can use any name or settings, as it can be removed later.
-1. Don't forget to click **Save**.
-
-<img width="1313" alt="image" src="https://github.com/user-attachments/assets/e8650f63-cfca-42bf-b610-5b83db8d36a1" />
-
-> [!WARNING]
-> The red warnings in the above screenshot are always visible, but they should disappear once you click Save. If they don't, make sure you completed the steps in the [Adding the Depots to Your Packages](#adding-the-depots-to-your-packages) section. Since shared depots can't be added to packages until you configure them on this screen, you likely haven't completed those steps yet.
-
-> [!NOTE]  
-> You need at least one (non-shared) depot which is unique for every game. Without this, you'll run into issues while trying to complete the 'Your Game Build' checklist. Specifically the 'At Least One Build Configured' item will contain a note saying 'You need to have a build set as the default public build in the builds tab of the Steamworks settings'. Unfortunately, this tab will be missing a lot of the UI required to configure the default public build.
-> <img width="325" alt="image" src="https://github.com/user-attachments/assets/decbaebe-4ec3-4707-aac5-e035a0772341" />
->
-> To solve this, you can create a (non-shared) depot for your second game. Then in **SteamPipe** -> **Builds**, simply upload an empty zip for this depot. Instructions for this are similar to the [Uploading Steam Web Wrap](#uploading-steam-web-wrap) instructions. Don't forget to set the 'Set build live for branch' dropdown to 'default', as this is what completes the checklist item.
-> 
-> If you forgot to do this, you can still do this under the **Builds** tab. Set the `-- Select an app branch --` dropdown to 'default', click **Preview Change** and click the **Set Build Live Now** button.
-> 
-> It seems like this step purely exists to satisfy this checklist, since the Steam client appears to launch games without non-shared depots just fine. Heck, it seems like you can even delete the depot you just created without getting the checklist item unchecked again.
 
 ## Configuring Launch Options
 
