@@ -65,6 +65,13 @@ For you first Game, you can just follow the above instructions. Then when the ti
 
 If you see the same red warnings as in the above screenshot, make sure you completed the steps in the [Adding the Depots to Your Packages](#adding-the-depots-to-your-packages) section.
 
+> [!NOTE]  
+> You need at least one (non-shared) depot which is unique for every game. Without this, you'll run into issues while trying to complete the 'Your Game Build' checklist. Specifically the 'At Least One Build Configured' item will contain a note saying 'You need to have a build set as the default public build in the builds tab of the Steamworks settings'. Unfortunately, this tab will be missing a lot of the UI required to configure the default public build.
+> <img width="325" alt="image" src="https://github.com/user-attachments/assets/decbaebe-4ec3-4707-aac5-e035a0772341" />
+>
+> To solve this, we created a (non-shared) depot for our second game. Then in **SteamPipe** -> **Builds**, we simply uploaded an empty zip for this depot. Instructions for this are similar to the [Uploading Steam Web Wrap](#uploading-steam-web-wrap) instructions.
+> It seems like this step purely exists to satisfy this checklist, since the Steam client appears to launch games without non-shared depots just fine. Heck, it seems like you can even delete the depot you just created without getting the checklist item unchecked again.
+
 ## Configuring Launch Options
 
 Finally, Steam has to know which executable to launch and its command line flags. On the same page (under **Installation** -> **General Installation**) you can add the following two launch options:
