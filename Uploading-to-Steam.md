@@ -55,21 +55,23 @@ You might also be able to change the name of your install folder later, but we d
 
 For you first Game, you can just follow the above instructions. Then when the time comes to publish your second game:
 1. Head over to the **SteamPipe** -> **Depots** tab again
-2. Click the **Add Shared Depot** button
-3. Type the name of your first game
-4. Select one of the depots you created for your previous game.
-5. Repeat the process for all architectures
-6. Don't forget to click **Save**.
+1. Click the **Add Shared Depot** button
+1. Type the name of your first game
+1. Select one of the depots you created for your previous game.
+1. Repeat the process for all architectures
+1. Add at least one (non-shared) depot, you can use any name or settings, as it can be removed later.
+1. Don't forget to click **Save**.
 
-<img width="1396" alt="image" src="https://github.com/user-attachments/assets/d3016503-35ba-491f-b08c-e0e993fe9a26" />
+<img width="1313" alt="image" src="https://github.com/user-attachments/assets/e8650f63-cfca-42bf-b610-5b83db8d36a1" />
 
-If you see the same red warnings as in the above screenshot, make sure you completed the steps in the [Adding the Depots to Your Packages](#adding-the-depots-to-your-packages) section.
+> [!WARNING]
+> If you see the same red warnings as in the above screenshot, make sure you completed the steps in the [Adding the Depots to Your Packages](#adding-the-depots-to-your-packages) section.
 
 > [!NOTE]  
 > You need at least one (non-shared) depot which is unique for every game. Without this, you'll run into issues while trying to complete the 'Your Game Build' checklist. Specifically the 'At Least One Build Configured' item will contain a note saying 'You need to have a build set as the default public build in the builds tab of the Steamworks settings'. Unfortunately, this tab will be missing a lot of the UI required to configure the default public build.
 > <img width="325" alt="image" src="https://github.com/user-attachments/assets/decbaebe-4ec3-4707-aac5-e035a0772341" />
 >
-> To solve this, we created a (non-shared) depot for our second game. Then in **SteamPipe** -> **Builds**, we simply uploaded an empty zip for this depot. Instructions for this are similar to the [Uploading Steam Web Wrap](#uploading-steam-web-wrap) instructions.
+> To solve this, you can create a (non-shared) depot for your second game. Then in **SteamPipe** -> **Builds**, simply upload an empty zip for this depot. Instructions for this are similar to the [Uploading Steam Web Wrap](#uploading-steam-web-wrap) instructions. Once this is done
 > It seems like this step purely exists to satisfy this checklist, since the Steam client appears to launch games without non-shared depots just fine. Heck, it seems like you can even delete the depot you just created without getting the checklist item unchecked again.
 
 ## Configuring Launch Options
@@ -80,7 +82,16 @@ Finally, Steam has to know which executable to launch and its command line flags
 
 Make sure to point the `--url=` argument to your page.
 
-Once this is done, you can head over to the **Publish** tab and submit your changes. This will not release the game, only update your configuration, which is needed for the next step.
+## Publishing Your Configuration
+
+Now let's publish the changes we have made so far. Doing this will not release the game, only its configuration, which is needed for the next step.
+
+1. Head over to the **Publish** tab
+1. Now submit your changes using the **Prepare for Publishing** button, followed by the **Publish to Steam** button.
+1. Then enter 'STEAMWORKS' in the small text field.
+1. And finally click **Really Publish**.
+
+<img width="1357" alt="image" src="https://github.com/user-attachments/assets/4b3ed935-6b71-436c-aac6-4168339beb69" />
 
 ## Uploading Steam Web Wrap
 
@@ -89,6 +100,10 @@ Download the Linux and Windows build from the [releases page](https://github.com
 Since Steam Web Wrap is under the 2GB upload limit, you can upload it through the web interface. Click the 'here' link on the Builds page:
 
 <img width="553" alt="image" src="https://github.com/user-attachments/assets/be5cde8a-8f5e-47f9-8476-9f07806c6958" />
+
+> [!WARNING]
+> If you get an unhelpful error message while uploading, it is probably because you haven't published your new configuration for your depots yet.
+> Check [Publishing Your Configuration](#publishing-your-configuration) for instructions.
 
 Upload the two builds and optionally leave a note (such as the build version).
 Make sure to also set it live for the 'default' branch (if you want the changes to be available immediately) and then hit **Commit**.
