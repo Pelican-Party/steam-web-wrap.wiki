@@ -21,6 +21,16 @@ Additional command line flags include:
 - `--no-fullscreen` to launch the application in windowed mode
 - `--show-debug-menu` to include a 'Debug' menu (next to File, Edit, Window) that allows you to reload the page and show DevTools
 
+## Detecting if Your Game Is Running in Steam Web Wrap
+
+Steam Web Wrap exposes the global `steamWebWrap` object. You can check if it exists to determine whether to show certain UI or not:
+
+```js
+if ("steamWebWrap" in globalThis) {
+	exitButtonElement.classList.remove("hidden");
+}
+```
+
 ## Toggling Fullscreen Programmatically
 
 You can use the [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API) like you normally would:
@@ -42,7 +52,13 @@ Pages running in a browser don't normally start in fullscreen. But pages launche
 
 In a browser, users can close your page at any time. But since Steam Web Wrap launches games in full screen by default, it might be difficult for users to find out how to close your game.
 
-Even though they can still close the game through the steam overlay or by using shortcuts like `Alt` + `F4` or `Command` + `W`, you might want to add an exit button in your menu somewhere. You can close the game by calling `quitApp()`:
+Even though they can still close the game through the steam overlay or by using shortcuts like `Alt` + `F4` or `Command` + `W`, you might want to add an exit button in your menu somewhere. You can close the game by calling:
+
+```js
+window.close()
+```
+
+Or alternatively:
 
 ```js
 steamWebWrap.quitApp();
