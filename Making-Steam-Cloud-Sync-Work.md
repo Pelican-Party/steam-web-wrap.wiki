@@ -24,7 +24,11 @@ So now all that needs to be done is to let Steam know about these paths and it s
 4. Now you can fill in the paths for Steam Auto-Cloud. You could add the entire session directory here, but this will also include lots of cache files. For our game this directory easily exceeded the 10MB limit we set for ourselves. Instead we decided to only add the `IndexedDB` and `Local Storage` subdirectories, since those were the only storage APIs we were using for our game, but you can add as many paths as you like.
 
 > [!WARNING]
-> Technically this folder structure can't be relied upon as the Chromium project may make changes to the way things are stored in future updates. So normally you wouldn't want to rely on the fact that things don't break when syncing only specific files of this directory. If the user installs your game to another device for instance, and Steam Cloud is enabled, they would essentially start your game with only the `IndexedDB` and `Local Storage` subdirectories on their disk. Chromium does not make any guaranties that this setup is supported. However, we've found that this has worked fine so far for our use case, and future breakage seems unlikely.
+> Technically the Chromium team may make changes this folder structure in future updates. So normally you wouldn't want to rely on syncing only specific files of this directory.
+>
+> For example, say the user installs your game to another device with Steam Cloud enabled. They would essentially start your game with only the `IndexedDB` and `Local Storage` subdirectories on their disk. Chromium does not make any guaranties that this setup is supported. It might depend on some extra file that you didn't sync for instance.
+>
+> However, we've found that this approach has worked fine so far in practice. Future breakage seems unlikely, and even if it were to break, you'll still be in control of when you release a new version of Steam Web Wrap to your users.
 
 <img width="1309" height="328" alt="image" src="https://github.com/user-attachments/assets/2f265682-3ec3-4134-a7c5-5c5d961c9ac6" />
 
