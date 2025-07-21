@@ -23,10 +23,10 @@ Additional command line flags include:
 
 ## Detecting if Your Game Is Running in Steam Web Wrap
 
-Steam Web Wrap exposes the global `steamWebWrap` object. You can check if it exists to determine whether to show certain UI or not:
+You can use the user agent string to determine whether a page is opened in Steam Web Wrap or not. You can use this to determine whether to show certain UI for example:
 
 ```js
-if ("steamWebWrap" in globalThis) {
+if (navigator.userAgent.includes("steam-web-wrap/")) {
 	exitButtonElement.classList.remove("hidden");
 }
 ```
