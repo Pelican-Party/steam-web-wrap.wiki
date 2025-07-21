@@ -18,9 +18,9 @@ On Linux:
 
 Additional command line flags include:
 
-- `--appid=<your app id>` to configure your steam app id and make the Steamworks SDK work. This is only necessary during development, when launched from Steam, this app id will be determined automatically.
-- `--no-fullscreen` to launch the application in windowed mode.
-- `--show-debug-menu` to include a 'Debug' menu (next to File, Edit, Window) that allows you to reload the page and show DevTools.
+- `--appid=<your app id>` Configures your steam app id and makes the Steamworks SDK work. This is only necessary during development, when launched from Steam, this app id will be determined automatically.
+- `--no-fullscreen` Launches the application in windowed mode.
+- `--debug-mode` This adds several debugging functions such as a 'Debug' menu (next to File, Edit, Window) that allows you to reload the page and show DevTools. This also prevents the process from crashing on errors among other things that make development easier.
 
 ## Detecting if Your Game Is Running in Steam Web Wrap
 
