@@ -57,9 +57,3 @@ Even though they can still close the game through the steam overlay or by using 
 ```js
 window.close()
 ```
-
-Or alternatively:
-
-```js
-steamWebWrap.quitApp();
-```
