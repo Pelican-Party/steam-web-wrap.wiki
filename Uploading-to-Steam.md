@@ -86,6 +86,15 @@ And finally do the same for your development and beta packages:
 
 <img width="485" alt="image" src="https://github.com/user-attachments/assets/cce9f957-ab43-4bc6-949a-65824941aac6" />
 
+## Adding Steamworks Common Redistributables
+
+Now head over to **Installation** -> **Redistributables** and make sure to check **2022**.
+ 
+<img width="390" height="255" alt="image" src="https://github.com/user-attachments/assets/a60a798e-03ee-4558-863e-b65cac2164b9" />
+
+> [!CAUTION]
+> This option can be easy to miss. If you don't check this box, the game will likely start just fine for you, as you might already have Visual C++ Redistributables installed through other games. But new players or users with a fresh Windows installation will likely see an error when trying to launch your game.
+
 ## Configuring Launch Options
 
 Finally, Steam has to know which executable to launch and its command line flags. On the same page (under **Installation** -> **General Installation**) you can add the following two launch options:
