@@ -60,6 +60,8 @@ For you first Game, you can just follow the [Adding Depots in Steamworks instruc
 > If you forgot to do this, you can still do this under the **Builds** tab. Set the `-- Select an app branch --` dropdown to 'default', click **Preview Change** and click the **Set Build Live Now** button.
 > 
 > It seems like this step purely exists to satisfy this checklist, since the Steam client appears to launch games without non-shared depots just fine. Heck, it seems like you can even delete the depot you just created without getting the checklist item unchecked again.
+>
+> When you are about to release the game to the public, you'll run into a similar issue. This can also be resolved by adding a temporary depot.
 
 ## Adding the Depots to Your Packages
 
