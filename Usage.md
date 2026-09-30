@@ -1,19 +1,19 @@
 ## Launching Steam Web Wrap
 
-At the moment, only online pages can be run using Steam Web Wrap, so the first step is to make sure your game is published online somewhere. If you haven't done this yet, you may also use https://steam-web-wrap-demo.deno.dev/ for experimentation.
+At the moment, only online pages can be run using Steam Web Wrap, so the first step is to make sure your game is published online somewhere. If you haven't done this yet, you may also use https://steam-web-wrap-demo.jespertheend.deno.net/ for experimentation.
 
 To get started, you can download the latest build from [the releases page](https://github.com/Pelican-Party/steam-web-wrap/releases). Once downloaded and extracted, you can run the application and provide an url through the command line.
 
 On Windows:
 
 ```
-.\steam-web-wrap\launch.exe --url=https://steam-web-wrap-demo.deno.dev/
+.\steam-web-wrap\launch.exe --url=https://steam-web-wrap-demo.jespertheend.deno.net/
 ```
 
 On Linux:
 
 ```
-./steam-web-wrap/launch.sh --url=https://steam-web-wrap-demo.deno.dev/
+./steam-web-wrap/launch.sh --url=https://steam-web-wrap-demo.jespertheend.deno.net/
 ```
 
 Additional command line flags include:
